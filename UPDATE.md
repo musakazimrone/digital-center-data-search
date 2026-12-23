@@ -1,0 +1,3 @@
+# Auto-update (free, GitHub Releases)
+
+Repo: musakazimroni/digital-center-data-search — create it on GitHub, push this folder, then publish a Release with tag v1.0.0 (foundation restart; remove old v3.0.0 release first, next v1.0.1+) attaching DigitalCenterDataSearch.apk + DigitalCenterDataSearch.exe. Apps check the latest release on start, prompt, download and install in place; offline data stays. Until the first release exists, check shows no update. Bump VERSION in desktop/main.go and MainActivity.java each release. Android install needs user to allow 'install unknown apps' once. APK must keep same signing key for updates to install over old version.
